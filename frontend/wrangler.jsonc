@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "myfirstwebsite-frontend",
+  "name": "walk",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-10-01",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
@@ -41,9 +41,9 @@
   // variables in the Cloudflare dashboard (or in .env.production) as well.
   "vars": {
     "NEXT_PUBLIC_SITE_NAME": "Walk Metro Manila",
-    "NEXT_PUBLIC_SITE_URL": "https://myfirstwebsite-frontend.bragz87.workers.dev",
-    "NEXT_PUBLIC_ADMIN_URL": "https://myfirstwebsite.bragz87.workers.dev",
-    "NEXT_PUBLIC_API_URL": "https://myfirstwebsite.bragz87.workers.dev/api",
+    "NEXT_PUBLIC_SITE_URL": "https://walk.metromanila-frontend.workers.dev",
+    "NEXT_PUBLIC_ADMIN_URL": "https://myfirstwebsite.metromanila-frontend.workers.dev",
+    "NEXT_PUBLIC_API_URL": "https://myfirstwebsite.metromanila-frontend.workers.dev/api",
     "NEXT_PUBLIC_MEDIA_URL": ""
   }
 }

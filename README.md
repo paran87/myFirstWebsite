@@ -250,7 +250,7 @@ cd ../backend && npx wrangler secret put REVALIDATE_SECRET   # same value as the
 | Deploy command | `npx opennextjs-cloudflare deploy` | `npx opennextjs-cloudflare deploy` |
 
 The `name` in each `wrangler.jsonc` must match the Worker's name in Cloudflare
-(`myfirstwebsite` = backend, `myfirstwebsite-frontend` = frontend); Workers Builds fails the
+(`myfirstwebsite` = backend, `walk` = frontend); Workers Builds fails the
 build if they differ, and also if a `database_id` is still `REPLACE_WITH_DATABASE_ID`.
 
 `NEXT_PUBLIC_*` values are inlined at **build** time, so set them as *build variables*
